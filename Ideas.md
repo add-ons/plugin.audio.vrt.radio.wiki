@@ -5,6 +5,13 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Integrate with Audio sources to augment existing metadata
 - Add playlists like VRT Livestream addon
 - Youtube channel integration ?
+  - Radio 1: https://www.youtube.com/user/vrtradio1
+  - Radio 2: https://www.youtube.com/user/radio2inbeeld
+  - Klara: https://www.youtube.com/user/klararadio
+  - Studio Brussel: https://www.youtube.com/user/StuBru
+  - MNM: https://www.youtube.com/user/MNMbe
+  - Sporza: https://www.youtube.com/user/SporzaOfficial
+  - Ketnet: https://www.youtube.com/user/KetnetVideo
 - Add Settings
   - To select stream format (MPD, HLS, MP3 high, MP3 medium, AAC)
   - To select Radio 2 source (Antwerpen, Limburg, Oost-Vlaanderen, Vlaams-Brabant, West-Vlaanderen)
