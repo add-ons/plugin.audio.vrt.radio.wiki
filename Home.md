@@ -8,5 +8,9 @@ This is the collaborative space for the VRT Radio Kodi Add-on.
 
 *If you are looking for VRT video support, please look at: **[plugin.video.vrt.nu](https://github.com/pietje666/plugin.video.vrt.nu/wiki)***
 
+## User Documentation
+- [[Installing]]
+- [[Updating]]
+
 ## Development
 - [[Ideas]]
