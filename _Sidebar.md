@@ -1,3 +1,7 @@
+**User Documentation**
+- [[Installing]]
+- [[Updating]]
+
 **Development**
 - [[Ideas]]
 
