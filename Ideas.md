@@ -17,5 +17,4 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   - To select Radio 2 source (Antwerpen, Limburg, Oost-Vlaanderen, Vlaams-Brabant, West-Vlaanderen)
 - Add screenshots to metadata
 - Add a link to install the VRT NU Addon from the settings
-- Remove reliance on **requests** module
 - ~Compress icon and fanart better~
