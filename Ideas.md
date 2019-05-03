@@ -15,3 +15,5 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add Settings
   - To select stream format (MPD, HLS, MP3 high, MP3 medium, AAC)
   - To select Radio 2 source (Antwerpen, Limburg, Oost-Vlaanderen, Vlaams-Brabant, West-Vlaanderen)
+- Add screenshots to metadata
+- ~Compress icon and fanart better~
