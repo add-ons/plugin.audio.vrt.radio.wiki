@@ -1,7 +1,7 @@
 # Installing the VRT Radio Kodi addon
 
 ## Easy install
-The VRT Radio Kodi addon ships in the default **Kodi Add-ons repository**.
+The VRT Radio Kodi addon ships in the default **Kodi Add-ons repository** starting from Kodi Leia.
 
 In Kodi, simply **Search add-ons** for `VRT`, and install the add-on.
 
