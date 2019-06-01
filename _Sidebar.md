@@ -6,5 +6,5 @@
 - [[Ideas]]
 
 **Other links**<br/>
-[Kodi addons](https://kodi.tv/addon/plugins-audio-add-ons/vrt-radio-0),
+[Kodi addons](https://kodi.tv/addon/music-add-ons-plugins/vrt-radio),
 [Kodi wiki](https://kodi.wiki/view/Add-on:VRT_Radio)
