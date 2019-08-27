@@ -18,3 +18,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add screenshots to metadata
 - Add a link to install the VRT NU Addon from the settings
 - ~Compress icon and fanart better~
+- Add more content from VRT Radio websites
+  - Programs
+  - Playlist
+  - Podcasts
