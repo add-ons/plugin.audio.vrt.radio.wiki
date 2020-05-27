@@ -15,6 +15,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Add Settings
   - To select stream format (MPD, HLS, MP3 high, MP3 medium, AAC)
   - To select Radio 2 source (Antwerpen, Limburg, Oost-Vlaanderen, Vlaams-Brabant, West-Vlaanderen)
+  - To enable/disable IPTV Manager integration
 - Add screenshots to metadata
 - Add a link to install the VRT NU Addon from the settings
 - ~Compress icon and fanart better~
